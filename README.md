@@ -17,6 +17,8 @@ I'm learning C++ and using this repository to document my progress and practice 
 | Exercise | Description |
 |---|---|
 | Grade Calculator | Calculates passed, failed, average, sum, and highest grade |
+| Ticket Price Calculator | Calculates ticket prices based on ticket type and age discounts |
+| ATM Simulation | Simulates an ATM with PIN authentication, balance checking, deposits, and withdrawals |
 
 ## Language
 C++
